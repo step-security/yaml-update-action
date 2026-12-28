@@ -38,7 +38,7 @@
   "publisher": "step-security",
   "license": "MIT",
   "dependencies": {
-    "@actions/core": "^2.0.3",
+    "@actions/core": "^3.0.1",
     "@octokit/rest": "^20.1.2",
     "axios": "^1.23.0",
     "jsonpath-plus": "^10.4.0"
