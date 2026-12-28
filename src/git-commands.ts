@@ -35,7 +35,7 @@ export const currentCommit = async (
     }
 
     commitSha = refData.object?.sha
-  } catch (error) {
+  } catch {
     const { data: refData } = await octo.git.getRef({
       owner: org,
       repo,
