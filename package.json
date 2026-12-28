@@ -1,6 +1,6 @@
 {
-  "name": "yaml-update-action",
-  "version": "0.16.1",
+  "name": "@step-security/yaml-update-action",
+  "version": "0.17.0",
   "private": true,
   "description": "Update YAML property with dynamic values",
   "homepage": "https://github.com/step-security/yaml-update-action",
@@ -20,7 +20,8 @@
     ".": "./dist/index.js"
   },
   "engines": {
-    "node": ">=24"
+    "node": ">=24",
+    "npm": ">=11"
   },
   "scripts": {
     "bundle": "npm run format:write && npm run package",
@@ -34,11 +35,12 @@
     "all": "npm run format:write && npm run lint && npm run test && npm run package"
   },
   "author": "step-security",
+  "publisher": "step-security",
   "license": "MIT",
   "dependencies": {
     "@actions/core": "^2.0.3",
     "@octokit/rest": "^20.1.2",
-    "axios": "^1.15.0",
+    "axios": "^1.23.0",
     "jsonpath-plus": "^10.4.0"
   },
   "devDependencies": {

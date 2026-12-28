@@ -5,8 +5,13 @@
   "action_type": "node",
   "upstream": {
     "repository": "fjogeleit/yaml-update-action",
-    "synced_tag": "v0.16.1",
-    "synced_commit": "04ff6ec06568fd21197db746472e36cc425de850",
+    "synced_tag": "v0.17.0",
+    "synced_commit": "dffe9a5223d84653c13374032382f6bb5de8e5ef",
     "archived": false
+  },
+  "build": {
+    "package_manager": "npm@11.19.1",
+    "node_version": "24",
+    "script": "all"
   }
 }
